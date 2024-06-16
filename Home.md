@@ -1,0 +1,1 @@
+# Bienvenu sur le Wiki de la formation Initiation à la programmation avec Python.

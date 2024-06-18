@@ -1,3 +1,4 @@
+```python
 [{'title': 'The Conjugal Configuration', 'duration': 20},
  {'title': 'The Wedding Gift Wormhole', 'duration': 21},
  {'title': 'The Procreation Calculation', 'duration': 20},
@@ -22,3 +23,4 @@
  {'title': 'The Maternal Conclusion', 'duration': 20},
  {'title': 'The Change Constant', 'duration': 19},
  {'title': 'The Stockholm Syndrome', 'duration': 23}]
+```

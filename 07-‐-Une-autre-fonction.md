@@ -1,1 +1,0 @@
-Dans un nouveau fichier source, créez une fonction qui va prendre en paramètre `hours` représentant un nombre d'heures et qui doit retourner le nombre de minutes correspondant.

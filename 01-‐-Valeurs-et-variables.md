@@ -1,10 +1,11 @@
 Pour découvrir la programmation avec le langage Python, nous allons construire un programme pas à pas.
 
+Nous allons travailler dans le package `exos` qui regroupera tout votre code de la formation.
+
+## Rappels
 Un *package* est un répertoire contenant un fichier `__init__.py` . Un package contient d’autres packages et/ou des modules.
 
 Un *module* est un fichier texte contenant du code python et portant l’extension .py.
-
-Nous allons travailler dans le package `exos` qui regroupera tout votre code de la formation.
 
 ## Premier exercice
 Sur mon compte PyFlix (c’est un peu comme Netflix, mais en Python), j’ai la première saison de Stranger Code à regarder. Il y a **8 épisodes** et chaque épisode fait **45 minutes** (c’est du Python, c’est carré…).

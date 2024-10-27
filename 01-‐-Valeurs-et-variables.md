@@ -8,14 +8,26 @@ Un *package* est un répertoire contenant un fichier `__init__.py` . Un package 
 Un *module* est un fichier texte contenant du code python et portant l’extension .py.
 
 ## Premier exercice
-Sur mon compte PyFlix (c’est un peu comme Netflix, mais en Python), j’ai la première saison de Stranger Code à regarder. Il y a **8 épisodes** et chaque épisode fait **45 minutes** (c’est du Python, c’est carré…).
+Créez un fichier source dans le répertoire `exos` que vous appellerez `exo_01a.py` .
 
-Créez un fichier source que vous appellerez `exo_01.py`.
+Votre formation a une **durée de 3 jours**, chaque jour ayant une **durée de 7 heures**.
 
-Écrivez le code pour afficher ces deux valeurs (durée et nombre d’épisodes). N’affichez que les valeurs, nous verrons la mise en forme plus tard.
+Dans votre script :
 
-Affichez la durée en minutes de la série. Pour cela, vous devez réutiliser les valeurs affichées précédemment.
+* affectez ces valeurs à des variables.
+* Affichez les valeurs de ces variables.
+* Calculez la durée totale en heure de votre formation et affichez cette durée.
 
-Nous allons d’ailleurs voir comment un code bien organisé aide à être maintenu : je me suis trompé, il y a 9 épisodes.
+Nous allons d’ailleurs voir comment un code bien organisé aide à être maintenu : je me suis trompé, la formation a une durée de 2 jours.
 
 Corrigez le code pour utiliser cette valeur. Logiquement, vous n’avez qu’un caractère à corriger avant de ré-exécuter le module.
+
+## Second exercice
+Créez un nouveau fichier source que vous nommerez `exo_01b.py` pour ce second exercice.
+
+La pause de midi du premier jour a durée 72 minutes. Affichez combien cela fait en heure(s) et minutes (vous pouvez évidemment afficher d’une part les heures et d’autre part les minutes).
+
+## Troisième exercice
+Dans le répertoire `exos`, vous trouverez un fichier `exo_01c.py`. Ce fichier contient du code qui interagit avec l’utilisateur. Il demande dans le terminal la durée de la formation en jours. Cette valeur est affectée à la variable `duration`.
+
+Utilisez le code existant pour afficher la valeur de cette durée **en heures**. Faites bien attention à la donnée retournée par la fonction…

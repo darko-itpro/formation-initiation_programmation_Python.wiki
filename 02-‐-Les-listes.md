@@ -4,26 +4,26 @@ Pour les exercices de cet énoncé, vous allez travailler avec les fichiers suiv
 * `exos/exo_02.py`qui vous est fourni.
 
 ## Exercice
-Nous allons représenter un épisode de *Stranger Code* de la manière suivante :
+Nous allons représenter une formation de la manière suivante :
 ```Python
-["The new Project", 1, 98, 0]
+["Python, initiation", 2, 1200, 0]
 ```
 
-Un épisode est représenté par une liste où :
-* Le premier élément est le titre
-* Le second est le numéro de l’épisode
-* Le troisième est la durée
-* Le quatrième est un entier représentant le nombre de fois où l’épisode a été vu. 
+Une formation est représenté par une liste où :
+* Le premier élément est le titre de la formation
+* Le second est sa durée
+* Le troisième est son prix
+* Le quatrième est un entier représentant le nombre d'inscrits. 
 
 Cette valeur est déclarée et affectée à une variable dans le fichier `exo_02.py`.
 
-* Affichez le titre de l’épisode.
+* Affichez le titre de la formation.
 * Affichez sa durée.
 
 Voyez si vous pouvez avoir un code « compréhensible ». 
 
 Enfin :
-* affichez le nombre de fois où l’épisode a été vu
+* affichez le nombre de participants
 * incrémentez cette valeur de 1
-* affichez le nombre de fois où l’épisode a été vu
+* affichez le nombre de participants
 * Incrémentez de nouveau plusieurs fois avec la même instruction.

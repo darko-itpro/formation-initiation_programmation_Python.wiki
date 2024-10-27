@@ -17,8 +17,8 @@ Pour les exercices de cet énoncé, vous allez reprendre l’un ou l’autre des
 Nous avons souhaité dans l’exercice précédent tester le code avec plusieurs données. Afin de faciliter cette étape, nous allons déporter le code dans une fonction.
 
 ## Première version
-Écrivez une fonction `is_viewed(episode)` qui affiche si l’épisode a été vu ou non.
-Note : affichez des chaines comme « Episode vu » ou « Episode non vu ».
+Écrivez une fonction `is_maintained(training:list)` qui affiche si la formation est assurée ou non.
+Note : affichez des chaines comme « Formation assurée » ou « Formation annulée ».
 
 ## Bonne pratique avec les fonctions
 Une *bonne* fonction ne fait qu’une seule chose (et la fait bien). Notre fonction en fait 2 : elle détermine un état et affiche celui-ci. Ceci est une mauvaise pratique car :
@@ -28,4 +28,4 @@ Une *bonne* fonction ne fait qu’une seule chose (et la fait bien). Notre fonct
 Il est donc préférable qu’une fonction qui calcule une valeur se contente de retourner cette valeur. Un autre composant s’occupera d’en faire autre chose.
 
 ## Seconde version
-Modifiez cette fonction pour qu’elle retourne `True` ou `False` en fonction du statut de l’épisode.
+Modifiez cette fonction pour qu’elle retourne le booléen `True` ou `False` en fonction du statut de l’épisode.

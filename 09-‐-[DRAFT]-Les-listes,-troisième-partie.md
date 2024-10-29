@@ -1,14 +1,28 @@
-## La playlist utilisateur
-Nous allons reprendre saison de Big Bang Theory.
+Soit une formation représentée sous forme du dictionnaire suivant :
 
-Les utilisateurs souhaitent suivre leur avancée dans une série, nous allons gérer ça sous forme d’une *playlist* qui sera une copie de la saison. Le prochain épisode à regarder est le premier de la playlist. Dès qu’il est vu, il est supprimé de la playlist.
+```python
+training = {"title":"Python, les fondamentaux",
+            "duration": 5,
+            "max_students": 8,
+            "students": [],
+           }
+```
 
-Commencez par créer un nouveau module dans lequel vous faites appel à la fonction `pyflix.datasource.get_season()` et affectez le retour à une variable `bbt_s12`.
+## Première question
+Écrivez une fonction `add_student(training:dict, student:dict)` qui ajoute un stagiaire à une formation. Pour tester, vous pouvez utiliser la donnée de formation ci-dessus et une donnée de stagiaire de l'exercice précédent.
 
-Créez  une copie de la liste de la saison 12 (`bbt_s12`) dans une variable `playlist` .
+## Seconde question
+Dans un nouveau fichier, recopiez le code suivant :
+```python
+first_training = {"title":"Python, les fondamentaux",
+                  "duration": 5,
+                  "max_students": 8,
+                  "students": [],
+                 }
+```
 
-Pour simuler la vision d’un épisode (le premier de la playlist), affichez simplement son titre. En même temps, supprimez-le de la playlist.
+Copiez ensuite cette formation dans une nouvelle variable `second_training`. Nous avons donc deux formation.
 
-La playlist ne contient que les épisodes restant à voir (actuellement un de moins que la série complète). Utilisez cette liste pour calculer la durée des épisodes restant **et calculez à nouveau, à partir de la liste de la saison**, sa durée totale pour comparer les deux valeurs.
+Ajoutez un participant à chaque formation. 
 
-Que remarquez-vous ?
+Vérifiez que tout s'est bien passé.

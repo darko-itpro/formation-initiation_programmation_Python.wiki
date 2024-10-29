@@ -1,26 +1,48 @@
-Nous allons lancer un service de streaming vidéo, PyFlix, un peu comme Netflix mais en Python. Nous allons donc gérer un catalogue.
+Nous allons lancer un service de formation. Nous avons une liste d'inscrits pour une formation Python **limitée à 12 places**.
 
-Le module `pyflix.datasource`  contient une fonction nommée `get_season()` qui retourne la liste des épisodes de la saison 12 de Big Bang Theory. Nous allons extraire des informations de cette liste.
-
-## Utiliser une fonction d’un autre module
-Pour utiliser cette fonction, ajoutez au début du module qui contiendra votre code la ligne :
+Voici la liste des inscrits :
 ```python
-import pyflix.datasource as ds
+students = [{'name': 'Éric de Voisin', 'company': 'Petitjean Bonnet et Fils'},
+            {'name': 'Richard Lamy', 'company': 'Bertin SA'},
+            {'name': 'Auguste Jourdan-Hernandez', 'company': 'Nguyen'},
+            {'name': 'Antoine Gaudin', 'company': 'Fournier'},
+            {'name': 'Capucine Bonnin du Bourgeois', 'company': 'Pelletier'},
+            {'name': 'Denise Rocher', 'company': 'Gosselin Boyer et Fils'},
+            {'name': 'Édouard Le Goff', 'company': 'Lemaire'},
+            {'name': 'Simone Chartier de la Richard', 'company': 'Bazin'},
+            {'name': 'Dominique Langlois', 'company': 'Chevallier'},
+            {'name': 'Denis-Roger Blot', 'company': 'Albert et Fils'},
+            {'name': 'Jacques Rousset', 'company': 'Devaux SARL'},
+            {'name': 'Georges Ledoux', 'company': 'Benard'},
+            {'name': 'Louise Maillet Le Maury', 'company': 'Auger Ruiz S.A.R.L.'},
+            {'name': 'Audrey Martin', 'company': 'Rocher Daniel S.A.'},
+            {'name': 'Frédéric Diaz-Pons', 'company': 'Lacombe'},
+            {'name': 'Patricia-Alexandria Maréchal', 'company': 'Leleu'},
+            {'name': 'Émile Cohen', 'company': 'Poirier et Fils'},
+            {'name': 'Maurice Evrard', 'company': 'Guilbert'},
+            {'name': 'Adélaïde Morel du Germain', 'company': 'Bigot'},
+            {'name': 'Marc Roche', 'company': 'Pages S.A.'}]
 ```
 
-Vous pourrez maintenant utiliser la fonction avec l’instruction :
+Recopiez cette liste dans vos sources.
+
+## Première question
+À partir de cette liste, créez une liste des personnes qui suivront la formation. Il s'agit des N premiers de cette liste `students` où N est le nombre de places disponibles pour la formation.
+
+Créez une deuxième liste qui représente la liste d'attente, c'est à dire à partir d'après le dernier stagiaire affecté à la formation jusqu'à la fin.
+
+## Deuxième question
+Si votre code fonctionne, modifiez la donnée des stagiaires par la suivante (la liste est réduite à 10 stagiaires) :
 ```python
-ds.get_season()
+students = [{'name': 'Éric de Voisin', 'company': 'Petitjean Bonnet et Fils'},
+            {'name': 'Richard Lamy', 'company': 'Bertin SA'},
+            {'name': 'Auguste Jourdan-Hernandez', 'company': 'Nguyen'},
+            {'name': 'Antoine Gaudin', 'company': 'Fournier'},
+            {'name': 'Capucine Bonnin du Bourgeois', 'company': 'Pelletier'},
+            {'name': 'Denise Rocher', 'company': 'Gosselin Boyer et Fils'},
+            {'name': 'Édouard Le Goff', 'company': 'Lemaire'},
+            {'name': 'Simone Chartier de la Richard', 'company': 'Bazin'},
+            {'name': 'Dominique Langlois', 'company': 'Chevallier'},]
 ```
 
-## Créez une référence de la donnée
-Affectez le retour de cette fonction à une variable `bbt_s12`. Il s’agit de la donnée de référence de la saison chargée en mémoire dans votre module.
-
-Nous considérons que **chaque épisode dure 23 minutes**, combien de temps dure la saison ? Vous pouvez conserver cette durée en minutes, il n’est pas demandé de la formater. 
-
-## Gérez votre playlist du soir
-Il faudra aller au lit dans **2 heures** maximum, je voudrai créer une liste des épisodes que je regarderai.
-Pour cela, commencez par déterminer le nombre d’épisodes qu’il sera possible de visionner à la suite en entier.
-À partir de `bbt_s12` , créez une liste à partir du début de `bbt_s12` et de ce nombre d’épisodes.
-
-Quel est le titre du dernier épisode que nous allons regarder ?
+Est-ce que votre code fonctionne toujours ?
